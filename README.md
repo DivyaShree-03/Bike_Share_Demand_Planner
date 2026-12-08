@@ -76,7 +76,7 @@ python -m pytest -v             # leakage, consistency, and app smoke tests
 
 ## Demo Video
 
-**Video:** [C:\Users\divya\Downloads\Bike-Demand-main\Bike-Demand-main\Bike-Demand-Forecasting-Planner.mp4]
+**Video:** [Bike-Demand-Forecasting-Planner.mp4]
 
 See [DEMO_SCRIPT.md](DEMO_SCRIPT.md) for the spoken walkthrough plan.
 
