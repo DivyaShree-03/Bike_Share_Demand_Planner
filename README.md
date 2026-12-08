@@ -2,7 +2,7 @@
 
 Rolling 24-hour bike-share expected rentals (demand estimate) with plain-language explanations, empirical daily uncertainty ranges, and strict no-leakage evaluation on the UCI Bike Sharing dataset.
 
-[**Live demo**](https://bikedemandforecasting.streamlit.app/) &nbsp;|&nbsp; ![Tests Passing](https://img.shields.io/badge/tests-35%20passing-5FB37A) &nbsp;|&nbsp; ![License: MIT](https://img.shields.io/badge/license-MIT-4F9D8F)
+[**Live demo**](https://bikesharedemandplanner.streamlit.app/) &nbsp;|&nbsp; ![Tests Passing](https://img.shields.io/badge/tests-35%20passing-5FB37A) &nbsp;|&nbsp; ![License: MIT](https://img.shields.io/badge/license-MIT-4F9D8F)
 
 | Normal day (`2012-12-04`) | Christmas Day (`2012-12-25`, Low confidence) | Mobile (`390 px`) |
 |---|---|---|
@@ -49,8 +49,8 @@ The headline model uses **calendar, holiday, and historical rental features only
 ## How to Run and Reproduce
 
 ```bash
-git clone https://github.com/VigneshwarRamadoss/Bike-Demand.git
-cd Bike-Demand-main
+git clone https://github.com/DivyaShree-03/Bike_Share_Demand_Planner
+cd Bike_Share_Demand_Planner
 python -m venv .venv
 .venv\Scripts\activate          # Windows (macOS/Linux: source .venv/bin/activate)
 python -m pip install -r requirements.txt
@@ -76,7 +76,7 @@ python -m pytest -v             # leakage, consistency, and app smoke tests
 
 ## Demo Video
 
-**Video:** [REPLACE WITH FINAL VIDEO LINK OR MP4 FILENAME]
+**Video:** [C:\Users\divya\Downloads\Bike-Demand-main\Bike-Demand-main\Bike-Demand-Forecasting-Planner.mp4]
 
 See [DEMO_SCRIPT.md](DEMO_SCRIPT.md) for the spoken walkthrough plan.
 
